@@ -1,0 +1,14 @@
+cookie:
+  expiry_days: 30
+  key: some_signature_key
+  name: some_cookie_name
+credentials:
+  usernames:
+    jsmith:
+      email: jsmith@gmail.com
+      name: John Smith
+      password: $2b$12$ii48Htpz1/P3NWlyGd8fpODV4B1vpTkBB9WdZYDChNI7HD7JOZ4fy
+    rbriggs:
+      email: rbriggs@gmail.com
+      name: Rebecca Briggs
+      password: $2b$12$fEOpXjgzwutljDB83lkHp.hGNIg0lemZ7VqD6ffMWS/T5fln.Ra/2
